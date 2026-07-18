@@ -1,0 +1,702 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B01158C13007AEA900E5B462 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B01158C03007AEA900E5B462 /* Assets.xcassets */; };
+		B01158C53007AEA900E5B462 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B01158C43007AEA900E5B462 /* Preview Assets.xcassets */; };
+		B01158CF3007AEA900E5B462 /* MANTISTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01158CE3007AEA900E5B462 /* MANTISTests.swift */; };
+		B01158D93007AEA900E5B462 /* MANTISUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01158D83007AEA900E5B462 /* MANTISUITests.swift */; };
+		B01158DB3007AEA900E5B462 /* MANTISUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01158DA3007AEA900E5B462 /* MANTISUITestsLaunchTests.swift */; };
+		B056AFB7300A9139008B3957 /* Card.swift in Sources */ = {isa = PBXBuildFile; fileRef = B056AFA2300A9139008B3957 /* Card.swift */; };
+		B056AFB8300A9139008B3957 /* Deck.swift in Sources */ = {isa = PBXBuildFile; fileRef = B056AFA3300A9139008B3957 /* Deck.swift */; };
+		B056AFB9300A9139008B3957 /* GameState.swift in Sources */ = {isa = PBXBuildFile; fileRef = B056AFA4300A9139008B3957 /* GameState.swift */; };
+		B056AFBA300A9139008B3957 /* Player.swift in Sources */ = {isa = PBXBuildFile; fileRef = B056AFA5300A9139008B3957 /* Player.swift */; };
+		B056AFBB300A9139008B3957 /* SlotCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = B056AFA6300A9139008B3957 /* SlotCard.swift */; };
+		B056AFBC300A9139008B3957 /* TipJarManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B056AFA7300A9139008B3957 /* TipJarManager.swift */; };
+		B056AFBD300A9139008B3957 /* CardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B056AFA9300A9139008B3957 /* CardView.swift */; };
+		B056AFBE300A9139008B3957 /* CrossTheRoadOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = B056AFAA300A9139008B3957 /* CrossTheRoadOverlay.swift */; };
+		B056AFBF300A9139008B3957 /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B056AFAB300A9139008B3957 /* GameView.swift */; };
+		B056AFC0300A9139008B3957 /* ModeSelectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B056AFAC300A9139008B3957 /* ModeSelectView.swift */; };
+		B056AFC1300A9139008B3957 /* PlayerSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B056AFAD300A9139008B3957 /* PlayerSetupView.swift */; };
+		B056AFC2300A9139008B3957 /* ResultsOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = B056AFAE300A9139008B3957 /* ResultsOverlay.swift */; };
+		B056AFC3300A9139008B3957 /* RoadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B056AFAF300A9139008B3957 /* RoadView.swift */; };
+		B056AFC4300A9139008B3957 /* StartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B056AFB0300A9139008B3957 /* StartView.swift */; };
+		B056AFC5300A9139008B3957 /* TipJarButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = B056AFB1300A9139008B3957 /* TipJarButton.swift */; };
+		B056AFC6300A9139008B3957 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B056AFB3300A9139008B3957 /* Assets.xcassets */; };
+		B056AFC7300A9139008B3957 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B056AFB4300A9139008B3957 /* ContentView.swift */; };
+		B056AFC8300A9139008B3957 /* MantisApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B056AFB5300A9139008B3957 /* MantisApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B01158CB3007AEA900E5B462 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B01158B13007AEA500E5B462 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B01158B83007AEA500E5B462;
+			remoteInfo = MANTIS;
+		};
+		B01158D53007AEA900E5B462 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B01158B13007AEA500E5B462 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B01158B83007AEA500E5B462;
+			remoteInfo = MANTIS;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		B01158B93007AEA500E5B462 /* MANTIS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MANTIS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B01158C03007AEA900E5B462 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B01158C23007AEA900E5B462 /* MANTIS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MANTIS.entitlements; sourceTree = "<group>"; };
+		B01158C43007AEA900E5B462 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		B01158CA3007AEA900E5B462 /* MANTISTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MANTISTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B01158CE3007AEA900E5B462 /* MANTISTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MANTISTests.swift; sourceTree = "<group>"; };
+		B01158D43007AEA900E5B462 /* MANTISUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MANTISUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B01158D83007AEA900E5B462 /* MANTISUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MANTISUITests.swift; sourceTree = "<group>"; };
+		B01158DA3007AEA900E5B462 /* MANTISUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MANTISUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		B056AFA2300A9139008B3957 /* Card.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Card.swift; sourceTree = "<group>"; };
+		B056AFA3300A9139008B3957 /* Deck.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Deck.swift; sourceTree = "<group>"; };
+		B056AFA4300A9139008B3957 /* GameState.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GameState.swift; sourceTree = "<group>"; };
+		B056AFA5300A9139008B3957 /* Player.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Player.swift; sourceTree = "<group>"; };
+		B056AFA6300A9139008B3957 /* SlotCard.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SlotCard.swift; sourceTree = "<group>"; };
+		B056AFA7300A9139008B3957 /* TipJarManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TipJarManager.swift; sourceTree = "<group>"; };
+		B056AFA9300A9139008B3957 /* CardView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CardView.swift; sourceTree = "<group>"; };
+		B056AFAA300A9139008B3957 /* CrossTheRoadOverlay.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CrossTheRoadOverlay.swift; sourceTree = "<group>"; };
+		B056AFAB300A9139008B3957 /* GameView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GameView.swift; sourceTree = "<group>"; };
+		B056AFAC300A9139008B3957 /* ModeSelectView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ModeSelectView.swift; sourceTree = "<group>"; };
+		B056AFAD300A9139008B3957 /* PlayerSetupView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PlayerSetupView.swift; sourceTree = "<group>"; };
+		B056AFAE300A9139008B3957 /* ResultsOverlay.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ResultsOverlay.swift; sourceTree = "<group>"; };
+		B056AFAF300A9139008B3957 /* RoadView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RoadView.swift; sourceTree = "<group>"; };
+		B056AFB0300A9139008B3957 /* StartView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = StartView.swift; sourceTree = "<group>"; };
+		B056AFB1300A9139008B3957 /* TipJarButton.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TipJarButton.swift; sourceTree = "<group>"; };
+		B056AFB3300A9139008B3957 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B056AFB4300A9139008B3957 /* ContentView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B056AFB5300A9139008B3957 /* MantisApp.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MantisApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B01158B63007AEA500E5B462 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B01158C73007AEA900E5B462 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B01158D13007AEA900E5B462 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B01158B03007AEA500E5B462 = {
+			isa = PBXGroup;
+			children = (
+				B01158BB3007AEA500E5B462 /* MANTIS */,
+				B01158CD3007AEA900E5B462 /* MANTISTests */,
+				B01158D73007AEA900E5B462 /* MANTISUITests */,
+				B01158BA3007AEA500E5B462 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B01158BA3007AEA500E5B462 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B01158B93007AEA500E5B462 /* MANTIS.app */,
+				B01158CA3007AEA900E5B462 /* MANTISTests.xctest */,
+				B01158D43007AEA900E5B462 /* MANTISUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B01158BB3007AEA500E5B462 /* MANTIS */ = {
+			isa = PBXGroup;
+			children = (
+				B01158C03007AEA900E5B462 /* Assets.xcassets */,
+				B01158C23007AEA900E5B462 /* MANTIS.entitlements */,
+				B056AFB6300A9139008B3957 /* Mantis */,
+				B01158C33007AEA900E5B462 /* Preview Content */,
+			);
+			path = MANTIS;
+			sourceTree = "<group>";
+		};
+		B01158C33007AEA900E5B462 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				B01158C43007AEA900E5B462 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		B01158CD3007AEA900E5B462 /* MANTISTests */ = {
+			isa = PBXGroup;
+			children = (
+				B01158CE3007AEA900E5B462 /* MANTISTests.swift */,
+			);
+			path = MANTISTests;
+			sourceTree = "<group>";
+		};
+		B01158D73007AEA900E5B462 /* MANTISUITests */ = {
+			isa = PBXGroup;
+			children = (
+				B01158D83007AEA900E5B462 /* MANTISUITests.swift */,
+				B01158DA3007AEA900E5B462 /* MANTISUITestsLaunchTests.swift */,
+			);
+			path = MANTISUITests;
+			sourceTree = "<group>";
+		};
+		B056AFA8300A9139008B3957 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B056AFA2300A9139008B3957 /* Card.swift */,
+				B056AFA3300A9139008B3957 /* Deck.swift */,
+				B056AFA4300A9139008B3957 /* GameState.swift */,
+				B056AFA5300A9139008B3957 /* Player.swift */,
+				B056AFA6300A9139008B3957 /* SlotCard.swift */,
+				B056AFA7300A9139008B3957 /* TipJarManager.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		B056AFB2300A9139008B3957 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B056AFA9300A9139008B3957 /* CardView.swift */,
+				B056AFAA300A9139008B3957 /* CrossTheRoadOverlay.swift */,
+				B056AFAB300A9139008B3957 /* GameView.swift */,
+				B056AFAC300A9139008B3957 /* ModeSelectView.swift */,
+				B056AFAD300A9139008B3957 /* PlayerSetupView.swift */,
+				B056AFAE300A9139008B3957 /* ResultsOverlay.swift */,
+				B056AFAF300A9139008B3957 /* RoadView.swift */,
+				B056AFB0300A9139008B3957 /* StartView.swift */,
+				B056AFB1300A9139008B3957 /* TipJarButton.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B056AFB6300A9139008B3957 /* Mantis */ = {
+			isa = PBXGroup;
+			children = (
+				B056AFA8300A9139008B3957 /* Models */,
+				B056AFB2300A9139008B3957 /* Views */,
+				B056AFB3300A9139008B3957 /* Assets.xcassets */,
+				B056AFB4300A9139008B3957 /* ContentView.swift */,
+				B056AFB5300A9139008B3957 /* MantisApp.swift */,
+			);
+			path = Mantis;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B01158B83007AEA500E5B462 /* MANTIS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B01158DE3007AEA900E5B462 /* Build configuration list for PBXNativeTarget "MANTIS" */;
+			buildPhases = (
+				B01158B53007AEA500E5B462 /* Sources */,
+				B01158B63007AEA500E5B462 /* Frameworks */,
+				B01158B73007AEA500E5B462 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MANTIS;
+			productName = MANTIS;
+			productReference = B01158B93007AEA500E5B462 /* MANTIS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B01158C93007AEA900E5B462 /* MANTISTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B01158E13007AEA900E5B462 /* Build configuration list for PBXNativeTarget "MANTISTests" */;
+			buildPhases = (
+				B01158C63007AEA900E5B462 /* Sources */,
+				B01158C73007AEA900E5B462 /* Frameworks */,
+				B01158C83007AEA900E5B462 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B01158CC3007AEA900E5B462 /* PBXTargetDependency */,
+			);
+			name = MANTISTests;
+			productName = MANTISTests;
+			productReference = B01158CA3007AEA900E5B462 /* MANTISTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		B01158D33007AEA900E5B462 /* MANTISUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B01158E43007AEA900E5B462 /* Build configuration list for PBXNativeTarget "MANTISUITests" */;
+			buildPhases = (
+				B01158D03007AEA900E5B462 /* Sources */,
+				B01158D13007AEA900E5B462 /* Frameworks */,
+				B01158D23007AEA900E5B462 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B01158D63007AEA900E5B462 /* PBXTargetDependency */,
+			);
+			name = MANTISUITests;
+			productName = MANTISUITests;
+			productReference = B01158D43007AEA900E5B462 /* MANTISUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B01158B13007AEA500E5B462 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					B01158B83007AEA500E5B462 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					B01158C93007AEA900E5B462 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = B01158B83007AEA500E5B462;
+					};
+					B01158D33007AEA900E5B462 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = B01158B83007AEA500E5B462;
+					};
+				};
+			};
+			buildConfigurationList = B01158B43007AEA500E5B462 /* Build configuration list for PBXProject "MANTIS" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B01158B03007AEA500E5B462;
+			productRefGroup = B01158BA3007AEA500E5B462 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B01158B83007AEA500E5B462 /* MANTIS */,
+				B01158C93007AEA900E5B462 /* MANTISTests */,
+				B01158D33007AEA900E5B462 /* MANTISUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B01158B73007AEA500E5B462 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B01158C53007AEA900E5B462 /* Preview Assets.xcassets in Resources */,
+				B056AFC6300A9139008B3957 /* Assets.xcassets in Resources */,
+				B01158C13007AEA900E5B462 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B01158C83007AEA900E5B462 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B01158D23007AEA900E5B462 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B01158B53007AEA500E5B462 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B056AFBD300A9139008B3957 /* CardView.swift in Sources */,
+				B056AFBA300A9139008B3957 /* Player.swift in Sources */,
+				B056AFC7300A9139008B3957 /* ContentView.swift in Sources */,
+				B056AFBB300A9139008B3957 /* SlotCard.swift in Sources */,
+				B056AFC5300A9139008B3957 /* TipJarButton.swift in Sources */,
+				B056AFB9300A9139008B3957 /* GameState.swift in Sources */,
+				B056AFBF300A9139008B3957 /* GameView.swift in Sources */,
+				B056AFC0300A9139008B3957 /* ModeSelectView.swift in Sources */,
+				B056AFC8300A9139008B3957 /* MantisApp.swift in Sources */,
+				B056AFC1300A9139008B3957 /* PlayerSetupView.swift in Sources */,
+				B056AFB8300A9139008B3957 /* Deck.swift in Sources */,
+				B056AFB7300A9139008B3957 /* Card.swift in Sources */,
+				B056AFC3300A9139008B3957 /* RoadView.swift in Sources */,
+				B056AFBC300A9139008B3957 /* TipJarManager.swift in Sources */,
+				B056AFBE300A9139008B3957 /* CrossTheRoadOverlay.swift in Sources */,
+				B056AFC2300A9139008B3957 /* ResultsOverlay.swift in Sources */,
+				B056AFC4300A9139008B3957 /* StartView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B01158C63007AEA900E5B462 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B01158CF3007AEA900E5B462 /* MANTISTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B01158D03007AEA900E5B462 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B01158DB3007AEA900E5B462 /* MANTISUITestsLaunchTests.swift in Sources */,
+				B01158D93007AEA900E5B462 /* MANTISUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B01158CC3007AEA900E5B462 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B01158B83007AEA500E5B462 /* MANTIS */;
+			targetProxy = B01158CB3007AEA900E5B462 /* PBXContainerItemProxy */;
+		};
+		B01158D63007AEA900E5B462 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B01158B83007AEA500E5B462 /* MANTIS */;
+			targetProxy = B01158D53007AEA900E5B462 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		B01158DC3007AEA900E5B462 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B01158DD3007AEA900E5B462 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		B01158DF3007AEA900E5B462 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MANTIS/MANTIS.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"MANTIS/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.3;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Brixtim.MANTIS;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B01158E03007AEA900E5B462 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MANTIS/MANTIS.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"MANTIS/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.3;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Brixtim.MANTIS;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B01158E23007AEA900E5B462 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MACOSX_DEPLOYMENT_TARGET = 14.3;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Brixtim.MANTISTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MANTIS.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MANTIS";
+			};
+			name = Debug;
+		};
+		B01158E33007AEA900E5B462 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MACOSX_DEPLOYMENT_TARGET = 14.3;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Brixtim.MANTISTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MANTIS.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MANTIS";
+			};
+			name = Release;
+		};
+		B01158E53007AEA900E5B462 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MACOSX_DEPLOYMENT_TARGET = 14.3;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Brixtim.MANTISUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MANTIS;
+			};
+			name = Debug;
+		};
+		B01158E63007AEA900E5B462 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MACOSX_DEPLOYMENT_TARGET = 14.3;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Brixtim.MANTISUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MANTIS;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B01158B43007AEA500E5B462 /* Build configuration list for PBXProject "MANTIS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B01158DC3007AEA900E5B462 /* Debug */,
+				B01158DD3007AEA900E5B462 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B01158DE3007AEA900E5B462 /* Build configuration list for PBXNativeTarget "MANTIS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B01158DF3007AEA900E5B462 /* Debug */,
+				B01158E03007AEA900E5B462 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B01158E13007AEA900E5B462 /* Build configuration list for PBXNativeTarget "MANTISTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B01158E23007AEA900E5B462 /* Debug */,
+				B01158E33007AEA900E5B462 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B01158E43007AEA900E5B462 /* Build configuration list for PBXNativeTarget "MANTISUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B01158E53007AEA900E5B462 /* Debug */,
+				B01158E63007AEA900E5B462 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B01158B13007AEA500E5B462 /* Project object */;
+}
